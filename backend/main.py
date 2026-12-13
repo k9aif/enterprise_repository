@@ -44,7 +44,7 @@ class NoCacheStaticFiles(StaticFiles):
         return response
 
 
-app = FastAPI(title="k9x Enterprise Repository", version="0.1.0")
+app = FastAPI(title="k9x Enterprise Repository", version="1.1.0")
 
 app.include_router(artifacts_router)
 app.include_router(standards_router)

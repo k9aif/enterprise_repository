@@ -10,6 +10,12 @@ enterprise. It's the agentic-world equivalent of what an SOA service
 registry (UDDI) or an API catalog (SwaggerHub) used to provide, but for
 SBB/ABB artifacts instead of services or APIs.
 
+## Release status (1.1.0)
+
+1.1.0 is the first stable release; earlier releases were labelled Beta. Stable means: the API changes only by
+addition on 1.x, and a breaking change needs 2.0. No behaviour changed from 1.0.1 to 1.1.0: the release marks the
+end of Beta.
+
 No off-the-shelf open-source "TOGAF repository" product exists. TOGAF
 defines the repository structure, not a product. This is that structure,
 implemented directly on PostgreSQL, following k9x_continuum's own proven

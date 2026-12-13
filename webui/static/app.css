@@ -126,12 +126,7 @@ a:hover { text-decoration: underline; }
   background: var(--accent-light); color: var(--accent);
 }
 .badge.mandatory { background: #fee2e2; color: #991b1b; }
-.beta-badge {
-  display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .4px;
-  text-transform: uppercase; color: var(--warning); background: #fef3c7;
-  padding: 1px 6px; border-radius: 99px; vertical-align: middle;
-}
-body.dark .beta-badge { background: #422006; color: #fde68a; }
+
 body.dark .badge.mandatory { background: #450a0a; color: #fca5a5; }
 .badge.framework-TOGAF  { background: #eef2ff; color: #4338ca; }
 .badge.framework-DoDAF  { background: #e0f2fe; color: #0369a1; }
